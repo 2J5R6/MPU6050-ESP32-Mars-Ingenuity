@@ -386,13 +386,13 @@ loader.load('/public/Ingenuity_v3.glb', function(gltf) {
 ## 👨‍💻 Información del Desarrollador
 
 ### Autor
-**Julia** - Estudiante de Ingeniería  
+**Julian Andres Rosas Sanchez** - Estudiante de Ingeniería  
 Universidad Militar Nueva Granada  
 Semestre VI - Microcontroladores  
 
 ### Datos Académicos
 - **Materia**: Sistemas de Microcontroladores
-- **Período**: Segundo Semestre 2024
+- **Período**: Segundo Semestre 2025
 - **Proyecto**: Sistema de Adquisición y Visualización en Tiempo Real
 - **Tecnologías**: ESP32, MPU6050, Node.js, Three.js, Web APIs
 
@@ -407,7 +407,7 @@ Semestre VI - Microcontroladores
 ```
 MIT License
 
-Copyright (c) 2024 Julia - Universidad Militar
+Copyright (c) 2024 Julian Rosas
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
